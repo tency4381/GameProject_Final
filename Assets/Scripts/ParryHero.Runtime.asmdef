@@ -1,0 +1,8 @@
+{
+  "name": "ParryHero.Runtime",
+  "rootNamespace": "ParryHero",
+  "references": [
+    "Unity.InputSystem",
+    "UnityEngine.UI"
+  ]
+}

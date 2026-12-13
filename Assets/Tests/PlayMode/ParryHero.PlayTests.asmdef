@@ -1,0 +1,11 @@
+{
+  "name": "ParryHero.PlayTests",
+  "references": [
+    "ParryHero.Runtime",
+    "Unity.InputSystem",
+    "UnityEngine.UI"
+  ],
+  "optionalUnityReferences": [
+    "TestAssemblies"
+  ]
+}
