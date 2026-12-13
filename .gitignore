@@ -9,3 +9,7 @@
 /*.sln
 /*.docx
 ~$*
+
+# Local project notes
+/AGENTS.md
+/README_KO.md

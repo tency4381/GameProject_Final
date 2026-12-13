@@ -8,6 +8,6 @@
 2. Unity `6000.0.84f1`에서 [Main 씬](Assets/Scenes/Main.unity)을 열고 Play를 누른다.
 3. 스페이스바로 결투를 시작하고, 각 타격 시각에 맞춰 누른다. 결과 화면에서는 같은 키로 재도전한다.
 
-Windows 실행 파일은 Unity 메뉴의 **패링 → Windows 프로토타입 빌드**에서 만든다. 출력 위치는 `Builds/Windows/ParryHero.exe`다.
+## Windows 실행 파일 만들기
 
-[자세한 조작법, 코드 구성, 테스트](README_KO.md)
+Unity 메뉴에서 **패링 → Windows 프로토타입 빌드**를 선택한다. 빌드가 끝나면 `Builds/Windows/ParryHero.exe`를 실행한다. 실행 파일과 같은 폴더에 생성된 데이터 폴더와 DLL도 함께 둔다.
